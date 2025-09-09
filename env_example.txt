@@ -1,0 +1,24 @@
+# Environment Variables for Water Quality Monitoring System
+
+# Flask Configuration
+SECRET_KEY=your_secret_key_here
+FLASK_ENV=development
+
+# Database Configuration
+MONGODB_URI=mongodb://localhost:27017/water_quality_db
+
+# Email Configuration
+MAIL_USERNAME=your_email@gmail.com
+MAIL_PASSWORD=your_app_password_here
+MAIL_DEFAULT_SENDER=your_email@gmail.com
+ADMIN_EMAIL=your_email@gmail.com
+
+# ThingSpeak Configuration
+THINGSPEAK_CHANNEL_ID=your_channel_id
+THINGSPEAK_READ_API_KEY=your_api_key
+
+# CORS Configuration
+CORS_ORIGINS=http://localhost:3000,http://localhost:3001
+
+# Frontend URL
+FRONTEND_URL=http://localhost:3000
